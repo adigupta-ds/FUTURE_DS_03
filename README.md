@@ -50,12 +50,9 @@ The objective is to understand conversion performance and identify where users d
 - Tableau Dashboard (.twbx)  
 - Dataset (CSV/Excel)  
 - Dashboard Screenshot  
-## 📸 Dashboard Preview
-
-![Dashboard](https://raw.githubusercontent.com/shubhamthorat23/FUTURE_DS_03/main/DashboardScreenshot.png)
 
 ## 👨‍💻 Author
-**Shubham Thorat**  
+**Aditya Gupta**  
 
 ---
 
